@@ -1,0 +1,8 @@
+name = "falaq-food-dashboard"
+pages_build_output_dir = "."
+compatibility_date = "2026-12-25"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "falaq-food-db"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
