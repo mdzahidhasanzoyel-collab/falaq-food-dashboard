@@ -5,4 +5,4 @@ compatibility_date = "2026-12-25"
 [[d1_databases]]
 binding = "DB"
 database_name = "falaq-food-db"
-database_id = "REPLACE_WITH_D1_DATABASE_ID"
+database_id = "f1fcd591-5869-4360-8717-721b30a3aeb5"
